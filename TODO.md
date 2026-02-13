@@ -1,0 +1,4 @@
+- [x] Create config/.env with MONGO_URI
+- [x] Create models/User.js with Mongoose schema
+- [x] Create server.js with Express setup, DB connection, and CRUD routes
+- [x] Run server with node server.js
